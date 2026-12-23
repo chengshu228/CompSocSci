@@ -1,5 +1,11 @@
 # Computational Social Science: Graduate Programs and Researchers
 
+> **Fork · 阅读导航**　这份计算社会科学名录按地区整理研究生项目、院系和研究者主页。先按地区找院校，再进入院系与研究者链接核对最新信息。
+>
+> [West](#west) · [Midwest](#midwest) · [Northeast](#northeast) · [South](#south) · [Outside of USA](#outside-of-usa) · [Full index](#table-of-contents)
+>
+> This fork preserves the original directory and [CC BY-NC-SA 4.0 license](#license). Check each program’s website for current faculty and admissions details.
+
 The list is incomplete. More at [Google Scholar](https://scholar.google.com/citations?hl=en&view_op=search_authors&mauthors=label%3Acomputational_social_science&btnG=).
 
 ## Contibution
